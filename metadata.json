@@ -1,0 +1,7 @@
+{
+  "name": "MediExtract AI",
+  "description": "An automated clinical text extraction system that uses Gemini 2.5 Flash to convert unstructured medical notes into structured patient data, identifying medications, diagnoses, vitals, and more.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
